@@ -166,7 +166,7 @@ footer p{max-width:75ch;margin:0 0 8px}
 <script>
 {
 const FILMS=JSON.parse(document.getElementById('films').textContent);
-const ART=Object.fromEntries(["teacher-li", "art-of-change", "child-of-empire", "cycle", "diatribes", "empathy-creatures", "in-the-mist", "insider-outsider", "jellyfish", "saffron", "notes-on-blindness", "otos-planet", "out-of-nowhere"].map(id=>[id,'art/'+id+'.jpg']));
+const ART=Object.fromEntries(["teacher-li", "art-of-change", "child-of-empire", "cycle", "diatribes", "empathy-creatures", "in-the-mist", "insider-outsider", "jellyfish", "in-the-current-of-being", "saffron", "notes-on-blindness", "otos-planet", "out-of-nowhere"].map(id=>[id,'art/'+id+'.jpg']));
 let canUpload=false, DB=null, ASSETS=null;
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const TEX=["tex-pastel","tex-coral","tex-ember"];
